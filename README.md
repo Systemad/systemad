@@ -1,27 +1,33 @@
-### Languages and Tools:
+# Hi, I'm Systemad 👋
 
-<img align="left" alt="C" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/c/c.png" />
+### Fullstack Developer · Python · Data Engineering · AI · DevOps
 
-<img align="left" alt="C++" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" />
+I'm a fullstack developer working with C#, .NET, React, TypeScript, and Blazor. I enjoy building complete applications and understanding how the pieces fit together, from backend services and APIs to the interfaces people use.
 
-<img align="left" alt="C#" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/csharp/csharp.png" />
+Alongside application development, I work with Python and explore data engineering, AI, and automation. I'm interested in connecting systems, working with data, and finding practical ways to integrate AI into applications and development workflows.
 
-<img align="left" alt="Python" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
+### 🔭 Interests & focus
 
-<img align="left" alt="Java" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" />
+- **Fullstack development:** Backend services, APIs, and frontend interfaces.
+- **Data engineering:** Data pipelines, processing, and integrations.
+- **AI & automation:** AI-assisted development, agents, and practical integrations.
+- **DevOps:** Development workflows, deployment, and tooling.
+- **Linux & open source:** Exploring tools and understanding how things work.
 
-<img align="left" alt="Linux" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/linux/linux.png" />
+### 🛠️ Languages & technologies
 
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,ts,js,react&theme=dark" alt="C#, .NET, Python, TypeScript, JavaScript and React" />
+</p>
 
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
+**Backend:** C# · .NET · Python  
+**Frontend:** React · TypeScript · Blazor  
+**Tools & environment:** Git · GitHub · Linux
 
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Git, GitHub and Linux" />
+</p>
 
-<br />
-<br />
+### 💻 Languages across my repos
 
-<details>
-  <summary>:zap: GitHub Stats</summary>
-  <img align="left" alt="systemad's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=systemad&show_icons=true&hide_border=true" />
-</details>
+![Language distribution](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Systemad&theme=github_dark)
